@@ -45,7 +45,7 @@ html {
 	z-index: 1;
 	display: flex;
 	flex-direction: column;
-	width: 25vw;        /* change this to resize the whole popup */
+	width: 35vw;        /* change this to resize the whole popup */
 	min-width: 320px;
 	max-width: 92vw;
 	max-height: 85vh;
