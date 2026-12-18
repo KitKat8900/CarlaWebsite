@@ -415,7 +415,7 @@ header li{
 		width: inherit;
 	}
 
-	.plant:hover {
+	.plant[href]:hover {
 		-webkit-filter: drop-shadow(5px 5px 5px yellow);
 		filter: drop-shadow(5px 5px 5px yellow);
 	}
