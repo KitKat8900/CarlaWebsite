@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blog + interviews</title>
+<style>
+  :root { --bg:#fffef9; --ink:#111; --blue:#2f4bf0; --banner:min(20vw, 240px); }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; }
+
+  .banner { position:absolute; top:0; left:0; width:100%; height:var(--banner); object-fit:cover; z-index:2; }
+
+  .index { position:fixed; top:calc(var(--bt, var(--banner)) + 30px); bottom:0; left:8px; overflow-y:auto; }
+  .index a { display:block; margin-bottom:clamp(14px, 4.5vh, 32px); color:inherit; text-decoration:none;
+             font-size:15px; transform:scaleX(.85); transform-origin:left; }
+  .index a:hover, .index a.active { color:var(--blue); }
+
+  main { padding-top:var(--banner); margin-left:40%; max-width:420px; padding-right:20px; }
+  section { min-height:100vh; scroll-margin-top:0;
+            padding-top:24px; box-sizing:border-box; font-size:14px; line-height:1.3; }
+  h2 { font-size:14px; margin:24px 0 16px; }
+
+  .intro { position:relative; min-height:calc(100vh - var(--banner)); }
+  .corner { position:fixed; right:12px; bottom:20px; text-align:left; z-index:1; }
+  .corner a { color:inherit; text-decoration:none; font-size:14px; }
+  .corner img { display:block; width:140px; margin-top:12px; mix-blend-mode:multiply; }
+
+  @media (max-width:700px) {
+    .index { top:var(--bt, var(--banner)); bottom:auto; left:0; right:0; display:flex; gap:18px; overflow-x:auto;
+             background:var(--bg); padding:12px 8px; white-space:nowrap; }
+    .index a { margin:0; transform:none; }
+    main { margin:0; padding:calc(var(--banner) + 45px) 16px 0; }
+    section { scroll-margin-top:45px; }
+    .corner { position:absolute; bottom:0; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<img class="banner" src="banner.png" alt="Row of kittens wearing headphones and bows">
+
+<nav class="index">
+  <a href="#next">OK WHATS NEXT</a>
+  <a href="#interview1">INTERVIEW 1</a>
+  <a href="#interview2">INTERVIEW 2</a>
+  <a href="#interview3">INTERVIEW 3</a>
+  <a href="#interview4">INTERVIEW 4</a>
+  <a href="index.html">HOMEPAGE</a>
+</nav>
+
+<main>
+  <section id="next" class="intro">
+    <div class="corner">
+      <a href="#bibliography">bibliography</a>
+      <img src="logo.png" alt="blog + interviews">
+    </div>
+  </section>
+
+  <section id="interview1">
+    <p>This interview is part of a collection of four different interviews.<br>Interviewee uses he/him pronouns.</p>
+    <h2>Would you consider yourself an EDM fan? On a scale of 1-10. How familiar are you with EDM?</h2>
+    <p>Yes. Yeah. I'd say maybe, like, an 8.</p>
+    <h2>Why, and since when?</h2>
+    <p>Maybe five years or so; I just like the music. I like how it's all very joyful in terms of the melody, like, happy, very energetic. Yeah, I like that.</p>
+    <h2>Do you listen to a specific type of EDM?</h2>
+    <p>Um. What do you call it when music is, like, generic? Music that everyone listens to. I guess mainstream, that's very all over the place; a lot of mainstream stuff is just based on who listens to it. There's like just crazy Melodies or crazy beats, [in EDM] and, um, I guess I'm slowly trying to branch off into more of like the heavier stuff, but a good song is something that you can sing to, or like listen to with a good memory or can rehearse the lyrics over again or something that you can connect to.</p>
+    <h2>So you would say that how accessible a song is matters in the type of music you listen to?</h2>
+    <p>Yeah, I'd love to be able to listen to a song because, like, if I can't sing along to it, then it's not really music.</p>
+    <h2>We've talked about our favourite EDM artists. Could you list them?</h2>
+    <p>Martin Garrix, Tïesto, Loud Luxury, Swedish House Mafia, Chain Smokers, Zedd, Alesso and Timmy Trumpet. I think those are the main ones.</p>
+    <h2>And just confirming, because EDM tends to have kind of androgynous names. These are all men?</h2>
+    <p>Yes.</p>
+    <h2>Would you say that EDM is male-dominated?</h2>
+    <p>Yes, but I feel like it's slowly, kind of, changing, like slowly becoming more balanced in certain parts of the world, but it takes time for that to reach everywhere. Vocals are more female-oriented as far as I know. There are male singers, but the majority of the songs that are popular or the songs that mean the most to a lot of people are all female singers.</p>
+    <h2>Why do you think it's mostly female singers?</h2>
+    <p>Because they have better voices. They can actually hit those beats, I guess. I don't know. Men are more attracted to female singers.</p>
+    <h2>Why do you think that, in a very faceless genre, especially compared to, like, Pop and Pop Personas, there's always been a focus on female aesthetics and showing off the woman in the music? Do you think they do it to the men too?</h2>
+    <p>No, I think the men don't really care. I feel like EDM is like a very closed Network, and when bringing other people in, you want to show someone who's more conventionally attractive, since that will garner more attention. Award, especially from the male side. But I don't know why they would do it because nobody really cares what you look like in EDM.</p>
+    <h2>Do you think female EDM artists and DJs kind of have to present themselves a little bit differently than male DJs? Is there more of an emphasis on how they look?</h2>
+    <p>I don't think so. No. I think it's a matter of what kind of music you play.</p>
+    <h2>John Summit tends to show up to a lot of his really big headlining gigs in a T-shirt and sweatpants. Do you think female DJs largely also show up like that?</h2>
+    <p>Yeah. I think it's just their style, right? An example is Calvin Harris; he wears just a white T-shirt and like a pair of pants, right? It's something he's comfortable in.</p>
+    <h2>But, do you think female DJs could also show up just wearing like a T-shirt and jeans, or do you think they're maybe expected to put a little bit more show into it?</h2>
+    <p>I think they feel like they have to put more show into it.</p>
+    <h2>Why do you think they feel like this?</h2>
+    <p>I don't know. I don't think they have to. I don't think I actually know. I think it's more of, like, their, like, representing their brand.</p>
+    <h2>How many EDM festivals have you been to?</h2>
+    <p>Probably seven or eight.</p>
+    <h2>How many have you seen a woman headlining?</h2>
+    <p>Oh, that's a great question. So I talked earlier about, like, how there are multiple stages; I've been to the concert where one woman has taken one of the stages, but not necessarily like, not the biggest stage.</p>
+    <h2>Can you name three female DJs?</h2>
+    <p>Oh f**k.</p>
+    <p>I don't know her name, but Larsson, Vera Larsson, something like that? Zara Larsson.</p>
+    <p>Um, and then you have Level Up and Rez. I don't know.</p>
+    <p><em>Note** Zara Larsson is a Pop Star.</em></p>
+    <p>I know mainstream is more dominated by men; I know for a fact, but I still think that it'll happen eventually. It's just that [women] need to appeal to the masses more.</p>
+    <h2>Why don't you think more women DJs don't appeal to masses?</h2>
+    <p>Uh, I couldn't tell you. No clue. I have no way of telling you for sure.</p>
+  </section>
+
+  <section id="interview2">
+    <p>This interview is part of a collection of four different interviews.<br>Interviewee uses he/she pronouns.</p>
+    <h2>First of all, do you listen to any type of EDM?</h2>
+    <p>Yes, yeah. The hyperpop umbrella, I'm really, really into Jersey Club right now, and Chicago juke music, and um, any type of fusion genre like mixing genres together with EDM I love.</p>
+    <h2>Could you tell me some of your favourite EDM artists?</h2>
+    <p>Underscores and Ninajirachi, Boards of Canada, Arca, KAYTRANADA, Loukeman, Jane Remover, Cannelle, A.J. Cook, Charli XCX.</p>
+    <h2>Could you clarify if those people that you said are all men?</h2>
+    <p>I think it's a mix of men and women.</p>
+    <h2>Is the EDM industry male-dominated?</h2>
+    <p>Yeah, I feel so. Yeah, women usually tend to be the vocalists, while men will make the music. It's pretty easy to Market. Current female artists have to work twice as hard appearance-wise to be considered.</p>
+    <h2>Do you think female EDM artists tend to have to put more Emphasis on their appearance?</h2>
+    <p>Yeah, for sure.</p>
+    <h2>Do you think some of these female DJs would be equally as successful- for example, Canelle- would be equally as successful if she showed up, kind of like how John Porter, uh, John Summit or Martin Garrix, who tend to show up in a t-shirt and sweatpants?</h2>
+    <p>Not at all. No. Not only a woman, but a West African woman in the EDM industry.</p>
+    <h2>Why?</h2>
+    <p>It's a whole thing about intersectionality, like, no matter what you do, your identity will follow you, and you can't separate your identity from who you are as a performer.</p>
+    <h2>Is there an emphasis on aesthetics and branding for female DJs?</h2>
+    <p>Yeah, when you say Canelle, I could see something, you know, like I could see a vibe, a brand, if that makes sense.</p>
+    <h2>Do you think Marshmallow, for example, or John Summit? Do you see that same Vibe? Do you think they have a Persona?</h2>
+    <p>Marshmallow, yeah, with the whole, like... Marshmallow mask, but not really a strong, crazy Persona; they just exist.</p>
+    <h2>Could you give me your top three, uh, most relevant female DJs or EDM artists?</h2>
+    <p>Okay, so. Underscores. She's really doing her big thing right now. HorsegiirL, obviously. And Charli XCX. HorsegiirL first, not because Charli XCX isn't more popular, but because people know her more as a singer than a DJ, and Underscores third.</p>
+    <h2>Jumping back into vocalists. Can you name someone like a prominent male DJ who tends to use female vocalists?</h2>
+    <p>Avicii, especially in like, I could be the one. I don't even think she's like credited, and no, she's definitely credited, but I, I don't know who's singing. I think [female vocalists] are interchangeable, especially when, like, artists do the whole “I made this song, and you're just like deep somewhere in the credits. If you scroll.” thing.</p>
+    <h2>Do you consider yourself someone who goes to many EDM shows? How would you describe it?</h2>
+    <p>Yeah, depends on the size of the artists. Usually, bigger artists will be in venues like History or Mod, and they'll be like multiple stages, lots of Open Spaces for people to dance, dancing is very prioritized, and if the artist it's smaller, they're probably in like a more independent venue or even like outside in places that are edgy, like under bridges, so it's like, a very close-Knit crowd.</p>
+    <h2>Are you familiar with P.L.U.R.?</h2>
+    <p>Oh yeah! P.L.U.R. is Amazing. It's Peace, Love, Unity, Respect, and you just have to go by that when you're in spaces. It's just. Don't be bad. Like, don't be a bad person. You're surrounded by people who deserve to be treated like humans, so just don't make them feel bad when they're listening to something that they love.</p>
+    <h2>Do you think P.L.U.R. is respected across all EDM genres?</h2>
+    <p>I feel like the more mainstream the genre or the artist, the less it's respected. When it comes to front-of-the-crowd Behavior, it's usually dudes.</p>
+    <h2>What do you mean by front-of-the-crowd behaviour?</h2>
+    <p>It's just the entitlement of, like, “We're all here to see this artist, but I want to see them more than you, so I'm gonna push right ahead.”</p>
+    <h2>Have you been to an EDM Festival where the headliner has been a woman?</h2>
+    <p>Hmm. Dang, sorry, I'm having a brain fart right now. I guess only at concerts. I went to Palomosa; [the headliner] was Thai Boy.</p>
+    <h2>Why do you think there aren't more Female DJs in mainstream EDM?</h2>
+    <p>People have a huge misogyny problem, and they like to discredit female DJs by immediately investigating footage of them performing, like, “Oh, was the deck even connected to the computer? What is she doing? She hasn't even touched a turntable. All she's doing is turning the knobs.” Men are more privileged in that way.</p>
+    <h2>When it comes to branding for female artists. What are any like consistencies that you've seen?</h2>
+    <p>I guess lots of white, paired with like pastel colours; although some change white for black. Super nostalgic throwbacks. They kind of lean into that.</p>
+    <p>When you look at Cannelle, oh my gosh, I have been following her since 2021, but ever since she went blue, she has been blue everything, so I associate that specific shade of blue because she uses it a lot in her branding, or like posters, flyers, and stuff like that.</p>
+    <p>Also, like music as like an aesthetic beyond sonics. Any type of music note is also prevalent, well. Underscores, of course, is very famously a big fan of music notes.</p>
+    <h2>Why do you think Nostalgia is big?</h2>
+    <p>Just like, you know, remember back when we were Carefree and younger, and we had fewer responsibilities, and we had fun.</p>
+  </section>
+  <section id="interview3">
+    <p>This interview is part of a collection of four different interviews.<br>Interviewee uses he/him pronouns.</p>
+    <h2>Would you consider yourself an EDM fan? On a scale of 1 to 10, how knowledgeable or familiar would you say you are with the genre?</h2>
+    <p>Overall, I'd probably give myself a 7, because I feel like I know EDM, but I know more about specific parts of it. I'm quite knowledgeable about House.</p>
+    <h2>That was actually the next question I was going to ask you: do you listen to any specific type of EDM?</h2>
+    <p>Yeah, I would say House. I also listen to some UK garage. And then within that, there's also breakbeat.</p>
+    <h2>Can you tell me some of your favourite EDM artists?</h2>
+    <p>My favourite one right now is Chris Stassy. I would also say Fred Again. He's an absolute weapon behind the decks; the way he can create sounds is something that really got me hooked. There's a new Duo called IDEMI. They're quite cool.</p>
+    <h2>Can you clarify if any of those are women, or are they all men?</h2>
+    <p>All of those I listed were men.</p>
+    <h2>Do you feel like the EDM industry as a whole is male-dominated?</h2>
+    <p>Yeah, I would definitely say so. Uh, I look at the up-and-coming DJs or the ones that are really on the rise right now, and they're pretty much all guys.</p>
+    <h2>Why do you think it's mostly all guys?</h2>
+    <p>I think that's kind of what we're used to; I'm in a music course, and we're learning about the history of the Disco scene, and women just aren't really mentioned. But a lot of women are very talented, and if they had the same exposure, they could be as popular as, if not more popular than, the guys.</p>
+    <h2>Do you think that male and female DJs face the same set of expectations when it comes to appearance and branding?</h2>
+    <p>Not quite sure. Just because I don't have much exposure to them [female DJs], because I think I'm fed a certain algorithm around the DJs I already interact with. Uh, I think it, it probably, but I can't really give a solid answer on that.</p>
+    <h2>Have you ever been to a festival, and if so, how many have you been to more or less?</h2>
+    <p>I sadly haven't been to any EDM festivals yet. I want to go. I almost went to Electric Island last year, but. Uh, that didn't happen.</p>
+    <h2>If you could go to any Festival in the world and you could have any headliner that you want, who would it be and which Festival would it be?</h2>
+    <p>I think it would be really cool to go to ADE, which is the Amsterdam Dance Event. It's a five-day event that takes place all over Amsterdam. And I think it would be Fred Again just because of how much of his shows are a full experience. It's not just the music; it's everything. It's the installation. Yeah, a dream.</p>
+    <h2>Can you explain to me what makes EDM visually a bit different?</h2>
+    <p>It’s typically much darker, the atmosphere moodier. The lights would be interacting more with the crowd, not necessarily just behind the performer. Like, you have big screens and then lights on the stage; you kind of have lights overhead in the middle of the space where you would be dancing, and maybe there would be also things hanging from the ceiling, which would reflect light. It's more integrated into the people dancing, not just with the person performing.</p>
+    <h2>Do you see any visual consistencies across branding for maybe popular male DJs and popular female DJs?</h2>
+    <p>[EDM is] definitely a visual feast for the eyes. Very, very bright, colourful. In a way, digital, a lot of them also incorporate Motion Graphics and very neon images.</p>
+    <h2>Why is there such an emphasis on the audience in EDM?</h2>
+    <p>If the people aren't dancing, then the DJ isn't doing their job. And so, to encourage people to dance, the lights and the visual elements add more stimuli to the music.</p>
+    <h2>Even though you haven't been to any festivals, do you keep up with announcements of who's performing?</h2>
+    <p>Oh yeah.</p>
+    <h2>Have you ever seen a woman headlining the main stage?</h2>
+    <p>Oh, um.</p>
+    <p>I don't think so. No, yeah, sadly, no.</p>
+    <h2>Why don't you think you've ever seen a woman headline?</h2>
+    <p>I think a lot of it comes down to exposure; platforms that publish DJ sets still are not fully on board with promoting female DJs.</p>
+    <h2>Why, why do you think that is?</h2>
+    <p>I'm not quite sure, honestly, um? I don't know. From what I'm seeing online, more people post clips of male DJs and then organizers think, oh, those are the really popular ones, so let's book them. There are so many clips of male DJs. People will just constantly see them like me, and you get into that echo chamber.</p>
+    <h2>Can you name three female DJs?</h2>
+    <p>Um, I'm not sure if I would be able to say ones that are necessarily relevant, because I don't like, I know, relevant ones, but I don't really listen to them.</p>
+    <p>There's this British DJ; her name is ALISHA. Um, she's quite technical; she's a minimal Tech house DJ, and that genre right now is really becoming popular.</p>
+    <p>And then, second, I would say is KI/KI. I forget what actual genre she does, if it's techno or if it's hard house. But she's becoming really popular now.</p>
+    <p>And then as a third one, underscores. Their music has really become popular now. I definitely think they're really one of the faces of the genre of hyperpop.</p>
+  </section>
+  <section id="interview4">
+    <p>This interview is part of a collection of four different interviews.<br>Interviewee uses she/her pronouns.</p>
+    <h2>What do you say you’re an EDM fan? On a scale of one to ten. How familiar are you with the genre?</h2>
+    <p>Yes, totally, I would say. I'd say an 8.</p>
+    <h2>Since when, and what do you like about the music?</h2>
+    <p>I think, um, since 2020. I think that's kind of when I got into it, and then a lot more over the last, like, 2 or 3 years. It's just like you can, like, inject it in your veins. It just gets you going. It's good for everything. I love it.</p>
+    <h2>Do you listen to like a specific type of EDM?</h2>
+    <p>I think I listened to more techno, trance, and Melodic.</p>
+    <h2>We've talked about our favourite artists, but could you list a couple?</h2>
+    <p>Okay, well, my favourite is Charli XCX, always. And then I also like Alice in Wonderland, underscores, Jane Remover, Ninajirachi, like the girlEDM kind of groups. Oh My God, SOPHIE, and also, like, A.J. Cook.</p>
+    <h2>Are these all men, or are they like a mix of men and women?</h2>
+    <p>A mix of men, women, non-binary, non-conformative individuals.</p>
+    <h2>In your opinion, is EDM male-dominated?</h2>
+    <p>Hmm, you know what! For me? I don't think that I seek out girl EDM. I think it's found me. So, I feel like I'm not in a male-dominated area of EDM. It may be, but not for me.</p>
+    <h2>Can you explain, like, what girlEDM is and why?</h2>
+    <p>It's like, different from mainstream EDM. It's very high energy. A lot of it is hyperpop as well. Like the glitchy kind of sound, like high-pitched as well. I feel like girlEDM was kind of created by Sophie. She was kind of the Pioneer; right now it's big because of like Kim Petras and Carolyn Polachek and Charli XCX and Slayyyter and Underscores.</p>
+    <p>It's just so rich and has a glitchy production. It's really glossy. I feel like I don't know how else to describe it.</p>
+    <h2>Do you think male DJs are expected to put in the same amount of effort into their appearance as female DJs?</h2>
+    <p>I think, for sure, female DJs are expected to put in more; like, I think male DJs can, you know, just be like total sleaze! Gray hoodie that hasn't been washed in, like, 17 years, and like, still, they'll be praised for whatever set they create. When it's a girl DJ, you're not just listening to her. You're looking at her, you know? So, I feel like. They're judged on a whole different level.</p>
+    <h2>Do you think a female DJ would face backlash if she showed up in a hoodie that hasn't been washed in 17 years?</h2>
+    <p>Oh, for sure. I think we have to definitely do a lot more to earn the respect, not just of the crowd, but like even just the EDM scene.</p>
+    <h2>Who do you think are the top three most relevant female DJs?</h2>
+    <p>I already mentioned who I think is the most relevant, which is SOPHIE. I feel like SOPHIE and A.J. Cook were the pioneers of hyperpop. They invented that glitchy sound, a really unique sound. Also, there's Alice in Wonderland. I think she's really, really, really good. I also love Charli.</p>
+    <h2>Do you keep up with news of who headlines a show?</h2>
+    <p>Yeah, like, I'm always looking at what's going on, what's playing nearby and who the headliners are.</p>
+    <h2>Have you ever seen a show where a woman is headlining?</h2>
+    <p>Yeah, I have. I saw Sophia Stel was was headlining- wait, no, she wasn't headlining. She was at the show, I think. You know, she’s doing a feminist moment by showing up in her unwashed hoodie. I think it's like her whole brand.</p>
+    <h2>So you haven't seen any judgment for Sophia Stel?</h2>
+    <p>I mean, I have seen people comment, but like, I don't really think that she cares. I think it's just comfort and, like, why care? And Underscores has been headlining, um, I think in, like, Sydney or something, as top Booker.</p>
+    <h2>When it comes to branding for female artists, what are some visual consistencies you've seen?</h2>
+    <p>There's a lot of sigilism in logos and things like that. I think colour is back. You know, it's not just like “Oh, black and white, you know, techno” nonsense. I think it's, I think it's bright, and it's, and it's fun. I also think girlEDM is unapologetically feminine. I saw like a show poster that had different pieces of jewelry and figures scanned to make the poster. I thought that was really cool; um, it might have been Tiffany Day.</p>
+    <h2>Why do you think there's such an emphasis on girliness within girlEDM?</h2>
+    <p>It's more so, like, taking it back, you know what I mean? Like, why should you have to hide your femininity if you're going to be in this space? You don't have to hide your femininity to be taken seriously.</p>
+    <h2>What are some unique criticisms you think female DJs face?</h2>
+    <p>“Set is set is not hard enough, not long enough.” If you're a woman in any industry, You're gonna get criticized for the most stupid things all the time. Sometimes you're just literally doing something new and better. They're definitely criticized for their appearance as well, like, slandered for literally anything.</p>
+    <p>I think their actions are a lot more scrutinized than those of a male DJ, like a male DJ can literally be sleeze! And it's not going to be like headlining news.</p>
+    <h2>How do you think the EDM Community is different from K-Pop fandoms or rock stars their following?</h2>
+    <p>There are so many artists that you'll know, or that you won't find out about until, like, until you hear them live in a set, or until they open for someone else that you know.</p>
+    <p>It's like clustered with lots more variation within the genre; I know, I keep saying Sophie and Charli, but it's not like you're gonna see Charli everywhere [in EDM].</p>
+    <p>And I think there's also like a sense of community. You know, it makes you feel cool. I feel cool. I feel cooler than other people; it makes me cool. Yeah, anyway, EDM makes you cool.</p>
+    <h2>Part of what I think makes girlEDM so unique is these very extravagant personas that are maybe not meant for like a male audience, as compared to maybe how female vocalists are always portrayed in a traditional sexy way in, for example, the Chainsmokers' music.</h2>
+    <p>I wouldn't say HorsegiirL very much caters to a male audience. She is a horse. Yeah, it is about what the people want to see, but it's not really about what the men want to see. It’s for people that don't have such a rigid Idea of gender.</p>
+    <h2>Why do you think there aren't more women in mainstream EDM?</h2>
+    <p>I think there are a lot of women in EDM, but fewer women in mainstream because they haven't been given the funding and the opportunity to soar. I don't think it's because of their lack of talent and lack of, like, a beautiful sound, because it's out there.</p>
+    <p>Like, there's no shortage of female EDM artists. There are a lot, and there will be more, but I think people need to trust them, trust their Visions. Give them money!</p>
+    <p>It needs to be taken seriously in the same way that EDM for men is.</p>
+  </section>
+</main>
+
+<script>
+  const links = document.querySelectorAll('.index a');
+  const banner = document.querySelector('.banner');
+
+  function update() {
+    document.documentElement.style.setProperty('--bt', Math.max(0, banner.offsetHeight - scrollY) + 'px');
+    let current = 'next';
+    document.querySelectorAll('section').forEach(s => {
+      if (s.getBoundingClientRect().top <= 80) current = s.id;
+    });
+    links.forEach(a => a.classList.toggle('active', a.hash === '#' + current && current !== 'next'));
+  }
+  addEventListener('scroll', update, { passive: true });
+  addEventListener('resize', update);
+  update();
+</script>
+</body>
+</html>
