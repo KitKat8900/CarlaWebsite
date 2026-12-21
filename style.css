@@ -1,5 +1,5 @@
 html {
-	--linkcolor: blue;
+	--linkcolor: #ff2e93;
 	--hovercolor: rgba(211, 211, 211, 0.477);
 	--mouse-x: 0; 
     --mouse-y: 0;
@@ -61,6 +61,16 @@ html {
 	color: #fff;
 	text-decoration: none;
 	font-family: Helvetica, Arial, sans-serif;
+}
+
+.artist-popup a:link,
+.artist-popup a:visited {
+	color: #ff2e93;
+}
+
+.artist-popup a:hover {
+	color: #ff2e93;
+	opacity: 0.75;
 }
 
 /* title with purple lines above and below */
@@ -186,10 +196,10 @@ strong{
 		text-decoration: underline;
 	}
 	li a:hover{
-		color:blue;
+		color: var(--linkcolor);
 	}
 	summary:hover{
-		color: blue;
+		color: var(--linkcolor);
 	}
 
 	#copy-btn{
