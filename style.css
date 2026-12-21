@@ -10,6 +10,11 @@ html {
 
 }
 
+a:link,
+a:visited {
+	color: var(--linkcolor);
+}
+
 @font-face {
 	font-family: 'Squeezed';
 	src: url('OTNeueMontreal-SemiBoldExtraSqueezed.otf') format('opentype');
