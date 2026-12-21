@@ -455,7 +455,10 @@ header li{
 		-webkit-filter: drop-shadow(5px 5px 5px yellow);
 		filter: drop-shadow(5px 5px 5px yellow);
 	}
-	.plant[href="#ninajirachi"]:hover {
+	.plant[href="#ninajirachi"]:hover,
+	.plant[href="#underscores"]:hover,
+	.plant[href="#charli-xcx"]:hover,
+	.plant[href="#sophie"]:hover {
 		-webkit-filter: drop-shadow(5px 5px 5px #ff2e93);
 		filter: drop-shadow(5px 5px 5px #ff2e93);
 	}
