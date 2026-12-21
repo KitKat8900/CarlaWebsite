@@ -126,15 +126,15 @@ a:visited {
 	font-family: Super, Arial, sans-serif;
 }
 
-#arca .popup-body {
-	grid-template-columns: minmax(0, 1.15fr) 1fr;
+#charli-xcx .listening,
+#ninajirachi .listening,
+#sophie .listening,
+#underscores .listening {
+	font-family: Super, Arial, sans-serif;
 }
 
-#charli-xcx .panel,
-#sophie .panel,
-#underscores .panel,
-#ninajirachi .panel {
-	box-shadow: 0 0 15px #ff2e93;
+#arca .popup-body {
+	grid-template-columns: minmax(0, 1.15fr) 1fr;
 }
 
 #underscores .panel {
@@ -454,6 +454,10 @@ header li{
 	.plant[href]:hover {
 		-webkit-filter: drop-shadow(5px 5px 5px yellow);
 		filter: drop-shadow(5px 5px 5px yellow);
+	}
+	.plant[href="#ninajirachi"]:hover {
+		-webkit-filter: drop-shadow(5px 5px 5px #ff2e93);
+		filter: drop-shadow(5px 5px 5px #ff2e93);
 	}
 	.plant.artist {
 	width: 8.5vw;
