@@ -115,10 +115,10 @@ a:visited {
 	margin: 0 0 1.2em;
 	padding: 0;
 	text-align: left;
-	text-transform: uppercase;
+	text-transform: none;
 	font-family: Helvetica, Arial, sans-serif;
-	font-size: clamp(0.55rem, 2.6cqw, 0.9rem);
-	line-height: 1.2;
+	font-size: 20px;
+	line-height: 24px;
 }
 
 #arca .popup-body {
