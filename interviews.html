@@ -14,6 +14,12 @@
     src:url("Riant-Semibold-TRIAL.otf") format("opentype");
     font-weight:600;
   }
+  @font-face {
+    font-family:"Riant Semibold Italic Trial";
+    src:url("Riant-SemiboldItalic-TRIAL.otf") format("opentype");
+    font-weight:600;
+    font-style:italic;
+  }
   :root { --bg:#ffffff; --ink:#111; --blue:#2f4bf0; --banner:min(20vw, 240px); }
   html { scroll-behavior: smooth; }
   body { margin:0; background:var(--bg); color:var(--ink); font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; }
@@ -32,7 +38,12 @@
   h2 { font-family:"Riant Semibold Trial", sans-serif; font-size:14px; font-weight:600; margin:24px 0 16px; }
   main > section:not(.intro) { font-size:24px; }
   main > section:not(.intro) h2 { font-size:24px; }
-  main > section:not(.intro) + section:not(.intro) { border-top:1px solid var(--ink); }
+  main > section:not(.intro) > p:first-child {
+    font-family:"Riant Semibold Italic Trial", sans-serif;
+    font-weight:600;
+    font-style:italic;
+  }
+  main > section:not(.intro) + section:not(.intro) { border-top:2px solid var(--ink); }
 
   .intro { position:relative; min-height:calc(100vh - var(--banner)); }
   .corner { position:fixed; right:12px; bottom:20px; text-align:left; z-index:1; }
