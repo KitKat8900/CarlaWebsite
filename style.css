@@ -137,6 +137,10 @@ a:visited {
 	box-shadow: 0 0 15px #ff2e93;
 }
 
+#underscores .panel {
+	width: 45vw;
+}
+
 #bg3d {
 	position: fixed;
 	inset: 0;
