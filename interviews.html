@@ -47,8 +47,8 @@
 
   .intro { position:relative; min-height:calc(100vh - var(--banner)); }
   .corner { position:fixed; right:12px; bottom:20px; text-align:left; z-index:1; }
-  .corner a { color:inherit; text-decoration:none; font-size:14px; }
-  .corner canvas { display:block; width:250px; height:100px; margin-top:12px; }
+  .corner a { display:block; width:max-content; color:inherit; text-decoration:none; font-size:14px; }
+  .corner canvas { display:block; width:300px; height:120px; margin-top:12px; }
 
   @media (max-width:700px) {
     .index { top:var(--bt, var(--banner)); bottom:auto; left:0; right:0; display:flex; gap:18px; overflow-x:auto;
@@ -90,8 +90,9 @@
 <main>
   <section id="next" class="intro">
     <div class="corner">
-      <a href="index.html">HOMEPAGE</a>
-      <canvas class="corner-model" data-model="web assets/OBJ/Asset 3.obj" role="img" aria-label="Interactive 3D model">Asset 3</canvas>
+      <a href="index.html" aria-label="Return to homepage">
+        <canvas class="corner-model" data-model="web assets/OBJ/Asset 3.obj" aria-hidden="true">Asset 3</canvas>
+      </a>
     </div>
   </section>
 
