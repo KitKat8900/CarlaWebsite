@@ -105,6 +105,10 @@ html {
 	line-height: 1.2;
 }
 
+#arca .popup-body {
+	grid-template-columns: minmax(0, 1.15fr) 1fr;
+}
+
 #bg3d {
 	position: fixed;
 	inset: 0;
