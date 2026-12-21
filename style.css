@@ -26,6 +26,7 @@ html {
 	visibility: hidden;
 	opacity: 0;
 	transition: all 0.3s;
+	font-family: Helvetica, Arial, sans-serif;
 }
 .artist-popup:target {
 	visibility: visible;
@@ -59,7 +60,7 @@ html {
 	right: 0;
 	color: #fff;
 	text-decoration: none;
-	font-family: 'Squeezed', Impact, sans-serif;
+	font-family: Helvetica, Arial, sans-serif;
 }
 
 /* title with purple lines above and below */
@@ -72,7 +73,7 @@ html {
 .artist-popup h2 {
 	margin: 0;
 	text-align: center;
-	font-family: 'Squeezed', Impact, 'Arial Narrow', sans-serif;
+	font-family: Helvetica, Arial, sans-serif;
 	font-weight: normal;
 	font-size: 4vw;                       /* fallback */
 	font-size: clamp(1.8rem, 15cqw, 5rem);
@@ -100,7 +101,7 @@ html {
 	padding: 0;
 	text-align: left;
 	text-transform: uppercase;
-	font-family: 'Squeezed', Impact, 'Arial Narrow', sans-serif;
+	font-family: Helvetica, Arial, sans-serif;
 	font-size: clamp(0.55rem, 2.6cqw, 0.9rem);
 	line-height: 1.2;
 }
