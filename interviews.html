@@ -6,6 +6,10 @@
 <title>blog + interviews</title>
 <style>
   @font-face {
+    font-family:"OT Neue Montreal Medium Squeezed";
+    src:url("OTNeueMontreal-MediumSqueezed.otf") format("opentype");
+  }
+  @font-face {
     font-family:"Riant Display Medium Trial";
     src:url("RiantDisplay-Medium-TRIAL.otf") format("opentype");
     font-weight:600;
@@ -18,7 +22,7 @@
 
   .index { position:fixed; top:calc(var(--bt, var(--banner)) + 30px); bottom:0; left:8px; overflow-y:auto; }
   .index a { display:block; margin-bottom:clamp(14px, 4.5vh, 32px); color:inherit; text-decoration:none;
-             font-size:15px; transform:scaleX(.85); transform-origin:left; }
+             font-family:"OT Neue Montreal Medium Squeezed", sans-serif; font-size:36px; transform:scaleX(.85); transform-origin:left; }
   .index a:hover, .index a.active { color:var(--blue); }
 
   main { padding-top:var(--banner); margin-left:40%; max-width:420px; padding-right:20px; }
