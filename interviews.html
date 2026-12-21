@@ -10,8 +10,8 @@
     src:url("OTNeueMontreal-MediumSqueezed.otf") format("opentype");
   }
   @font-face {
-    font-family:"Riant Display Medium Trial";
-    src:url("RiantDisplay-Medium-TRIAL.otf") format("opentype");
+    font-family:"Riant Semibold Trial";
+    src:url("Riant-Semibold-TRIAL.otf") format("opentype");
     font-weight:600;
   }
   :root { --bg:#ffffff; --ink:#111; --blue:#2f4bf0; --banner:min(20vw, 240px); }
@@ -22,15 +22,15 @@
 
   .index { position:fixed; top:calc(var(--bt, var(--banner)) + 30px); bottom:0; left:8px; overflow-y:auto; }
   .index a { display:block; margin-bottom:clamp(14px, 4.5vh, 32px); color:inherit; text-decoration:none;
-             font-family:"OT Neue Montreal Medium Squeezed", sans-serif; font-size:30px; transform:scaleX(.85); transform-origin:left; }
+             font-family:"OT Neue Montreal Medium Squeezed", sans-serif; font-size:24px; transform:scaleX(.85); transform-origin:left; }
   .index a:hover, .index a.active { color:var(--blue); }
 
   main { padding-top:var(--banner); margin-left:40%; max-width:420px; padding-right:20px; }
   section { min-height:100vh; scroll-margin-top:0;
             padding-top:24px; box-sizing:border-box; font-size:14px; line-height:1.3; }
-  h2 { font-family:"Riant Display Medium Trial", sans-serif; font-size:14px; font-weight:600; margin:24px 0 16px; }
-  main > section:not(.intro) { font-size:30px; }
-  main > section:not(.intro) h2 { font-size:30px; }
+  h2 { font-family:"Riant Semibold Trial", sans-serif; font-size:14px; font-weight:600; margin:24px 0 16px; }
+  main > section:not(.intro) { font-size:24px; }
+  main > section:not(.intro) h2 { font-size:24px; }
 
   .intro { position:relative; min-height:calc(100vh - var(--banner)); }
   .corner { position:fixed; right:12px; bottom:20px; text-align:left; z-index:1; }
