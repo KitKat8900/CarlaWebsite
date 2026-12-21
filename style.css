@@ -121,6 +121,11 @@ a:visited {
 	line-height: 24px;
 }
 
+.artist-popup .bibliography,
+.artist-popup .bibliography p {
+	font-family: Super, Arial, sans-serif;
+}
+
 #arca .popup-body {
 	grid-template-columns: minmax(0, 1.15fr) 1fr;
 }
