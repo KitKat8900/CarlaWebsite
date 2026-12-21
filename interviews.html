@@ -48,7 +48,7 @@
   .intro { position:relative; min-height:calc(100vh - var(--banner)); }
   .corner { position:fixed; right:12px; bottom:20px; text-align:left; z-index:1; }
   .corner a { color:inherit; text-decoration:none; font-size:14px; }
-  .corner img { display:block; width:140px; margin-top:12px; mix-blend-mode:multiply; }
+  .corner canvas { display:block; width:140px; height:58px; margin-top:12px; }
 
   @media (max-width:700px) {
     .index { top:var(--bt, var(--banner)); bottom:auto; left:0; right:0; display:flex; gap:18px; overflow-x:auto;
@@ -91,7 +91,7 @@
   <section id="next" class="intro">
     <div class="corner">
       <a href="index.html">HOMEPAGE</a>
-      <img src="logo.png" alt="blog + interviews">
+      <canvas class="corner-model" data-model="web assets/OBJ/Asset 3.obj" role="img" aria-label="Interactive 3D model">Asset 3</canvas>
     </div>
   </section>
 
@@ -285,6 +285,97 @@
   addEventListener('scroll', update, { passive: true });
   addEventListener('resize', update);
   update();
+</script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OBJLoader } from 'three/addons/loaders/OBJLoader.js';
+
+const canvas = document.querySelector('.corner-model');
+const mouse = { x: 0, y: 0 };
+const MAX_TURN = 0.5;
+const EASE = 0.08;
+
+window.addEventListener('pointermove', (event) => {
+  mouse.x = (event.clientX / window.innerWidth) * 2 - 1;
+  mouse.y = (event.clientY / window.innerHeight) * 2 - 1;
+});
+
+const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 1000);
+scene.add(new THREE.AmbientLight(0xffffff, 1.2));
+
+const light = new THREE.DirectionalLight(0xffffff, 2);
+light.position.set(2, 3, 5);
+scene.add(light);
+
+const pivot = new THREE.Group();
+scene.add(pivot);
+let size = null;
+
+function fit() {
+  const width = canvas.clientWidth;
+  const height = canvas.clientHeight;
+  if (!width || !height) return;
+
+  renderer.setSize(width, height, false);
+  camera.aspect = width / height;
+  camera.updateProjectionMatrix();
+
+  if (size) {
+    const tangent = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+    const distance = Math.max(
+      size.y / 2 / tangent,
+      size.x / 2 / (tangent * camera.aspect)
+    );
+    camera.position.set(0, 0, distance * 1.4 + size.z / 2);
+  }
+}
+
+const loader = new OBJLoader();
+loader.load(
+  canvas.dataset.model,
+  (model) => {
+    model.traverse((child) => {
+      if (child.isMesh) {
+        child.material = new THREE.MeshStandardMaterial({
+          color: 0x111111,
+          roughness: 0.5,
+          metalness: 0.2,
+          side: THREE.DoubleSide
+        });
+      }
+    });
+
+    const bounds = new THREE.Box3().setFromObject(model);
+    size = bounds.getSize(new THREE.Vector3());
+    model.position.sub(bounds.getCenter(new THREE.Vector3()));
+    pivot.add(model);
+    fit();
+  },
+  undefined,
+  (error) => console.error('Asset 3 failed to load', error)
+);
+
+fit();
+window.addEventListener('resize', fit);
+
+function animate() {
+  requestAnimationFrame(animate);
+  pivot.rotation.y += (mouse.x * MAX_TURN - pivot.rotation.y) * EASE;
+  pivot.rotation.x += (mouse.y * MAX_TURN - pivot.rotation.x) * EASE;
+  renderer.render(scene, camera);
+}
+
+animate();
 </script>
 </body>
 </html>
